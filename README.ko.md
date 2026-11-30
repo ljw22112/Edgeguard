@@ -7,6 +7,8 @@
 **MEC 기반 작업자–지게차 충돌 예측 AIoT 안전 서비스**
 2026 oneM2M International Hackathon · Team EdgeGuard (세종대학교)
 
+> 🏆 **32팀 중 3위**, 2026 oneM2M · ETSI MEC AIoT 해커톤 (ESTIMED)
+
 작업자 태그와 지게차 센서 데이터를 **oneM2M**으로 모으고, **ETSI MEC** 엣지에서 충돌을 1~3초 전에 예측합니다.
 위험하면 작업자 태그는 **기다려(WAIT) → 지나갔다(GO)** 를 알리고 지게차는 필요한 만큼만 감속합니다.
 망이나 서버가 끊겨도 단말끼리 직접 통신(D2D)해서 판단을 이어 갑니다.

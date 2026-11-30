@@ -4,6 +4,8 @@
 
 **Team EdgeGuard (Sejong University) · 2026 oneM2M International Hackathon**
 
+> 🏆 **3rd place out of 32 teams**, 2026 oneM2M · ETSI MEC AIoT Hackathon (ESTIMED)
+
 ![EdgeGuard architecture](img/architecture_en.png)
 
 ---

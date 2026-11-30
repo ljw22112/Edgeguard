@@ -7,6 +7,8 @@
 **MEC-based AIoT safety service that predicts worker–forklift collisions**
 2026 oneM2M International Hackathon · Team EdgeGuard (Sejong University)
 
+> 🏆 **3rd place out of 32 teams**, 2026 oneM2M · ETSI MEC AIoT Hackathon (ESTIMED)
+
 EdgeGuard collects worker-tag and forklift sensor data through **oneM2M** and predicts collisions 1–3 seconds ahead on an **ETSI MEC** edge.
 When there is a risk, the worker's tag says **WAIT → GO** (the forklift has passed) and the forklift slows down only as much as needed.
 If the network or the server fails, the devices talk to each other directly (D2D) and keep protecting people.

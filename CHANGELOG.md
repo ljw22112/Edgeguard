@@ -2,6 +2,9 @@
 
 All notable changes. Versions follow the project's milestones; dates are 2026.
 
+## 2026-11-30
+- **3rd place out of 32 teams** in the 2026 oneM2M · ETSI MEC AIoT Hackathon; noted at the top of the READMEs and the article.
+
 ## Unreleased — 2026-11-19
 - **Final evaluation format** (20-minute slot, 10-15 min presentation with demo video, then Q&A): narrated demo clip `results/edgeguard_demo_clip.mp4` (1 min 41 s, cut from the final video: live demo, firmware in the loop, MEC-driven handover) played after slide 8; scripts and deck notes updated (about 11 minutes in total). Q&A Q28 (why not a commercial simulator) and Q29 (vs truck-mounted camera or radar).
 
